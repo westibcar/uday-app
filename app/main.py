@@ -9,7 +9,7 @@ from app.utils.healthcheck import wait_for_db
 app = FastAPI(
     title="FastAPI Enterprise",
     description="API empresarial com FastAPI e PostgreSQL",
-    version="1.0.0"
+    version="2.0.0"
 )
 
 # Montar diretório de uploads
