@@ -7,9 +7,9 @@ from app.routes import auth, users, companies
 from app.utils.healthcheck import wait_for_db
 
 app = FastAPI(
-    title="FastAPI Enterprise",
-    description="API empresarial com FastAPI e PostgreSQL",
-    version="2.0.0"
+    title="FastAPI Enterprise - Sistema de Gestao",
+    description="Platataforma empresarial escalavel com FastAPI",
+    version="1.5.0"
 )
 
 # Montar diretório de uploads
